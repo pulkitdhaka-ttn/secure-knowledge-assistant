@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" width="920" height="560" role="img" aria-labelledby="title desc">
+  <title id="title">LangGraph agent</title>
+  <desc id="desc">Question goes to retrieve, then grade. A relevant result goes to generate. A weak result is rewritten once and retrieved again. Generate ends as a cited answer or I don't know.</desc>
+  <style>
+    text { font-family: "Segoe UI", system-ui, sans-serif; fill: #1c2333; }
+    .node { fill: #f4f6fb; stroke: #3b6cf6; stroke-width: 2; }
+    .decision { fill: #fff8e8; stroke: #b8860b; stroke-width: 2; }
+    .end { fill: #eef8f1; stroke: #2e7d4f; stroke-width: 2; }
+    .label { font-size: 15px; font-weight: 600; text-anchor: middle; }
+    .sub { font-size: 12px; fill: #5a6478; text-anchor: middle; }
+    .edge { fill: none; stroke: #3a4660; stroke-width: 1.6; }
+    .etag { font-size: 12px; fill: #3a4660; }
+  </style>
+
+  <text x="460" y="36" class="label" style="font-size:18px">LangGraph agent</text>
+
+  <rect class="node" x="360" y="58" width="200" height="52" rx="26"/>
+  <text x="460" y="89" class="label">Question</text>
+
+  <rect class="node" x="360" y="160" width="200" height="64" rx="10"/>
+  <text x="460" y="186" class="label">Retrieve</text>
+  <text x="460" y="206" class="sub">team-filtered search</text>
+
+  <polygon class="decision" points="460,268 590,328 460,388 330,328"/>
+  <text x="460" y="324" class="label">Grade</text>
+  <text x="460" y="342" class="sub">anything relevant?</text>
+
+  <rect class="node" x="40" y="296" width="210" height="64" rx="10"/>
+  <text x="145" y="322" class="label">Rewrite query</text>
+  <text x="145" y="342" class="sub">once, then search again</text>
+
+  <rect class="node" x="670" y="296" width="210" height="64" rx="10"/>
+  <text x="775" y="322" class="label">Generate</text>
+  <text x="775" y="342" class="sub">cite, or refuse</text>
+
+  <rect class="end" x="650" y="460" width="250" height="52" rx="26"/>
+  <text x="775" y="491" class="label">Cited answer or I don't know</text>
+
+  <path class="edge" d="M460 110 V160" marker-end="url(#arrow)"/>
+  <path class="edge" d="M460 224 V268" marker-end="url(#arrow)"/>
+
+  <path class="edge" d="M590 328 H670" marker-end="url(#arrow)"/>
+  <text x="630" y="318" class="etag">relevant</text>
+
+  <path class="edge" d="M330 348 H250" marker-end="url(#arrow)"/>
+  <text x="268" y="372" class="etag">not relevant,</text>
+  <text x="268" y="388" class="etag">first time</text>
+
+  <path class="edge" d="M145 296 V192 H360" marker-end="url(#arrow)"/>
+
+  <path class="edge" d="M520 388 C560 450 620 450 670 348" marker-end="url(#arrow)"/>
+  <text x="500" y="424" class="etag">not relevant, already rewritten</text>
+
+  <path class="edge" d="M775 360 V460" marker-end="url(#arrow)"/>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#3a4660"/>
+    </marker>
+  </defs>
+</svg>

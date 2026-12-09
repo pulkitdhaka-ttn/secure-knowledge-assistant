@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Secure Knowledge Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Secure Knowledge Assistant</h1>
+      <p>Ask a question about company policies. Answers only come from documents your API key is allowed to see.</p>
+    </header>
+
+    <form id="ask-form">
+      <label for="api-key">API key</label>
+      <input id="api-key" type="password" autocomplete="off" required placeholder="Enter your team API key">
+
+      <label for="question">Question</label>
+      <textarea id="question" rows="3" maxlength="4000" required
+        placeholder="e.g. How many days of annual leave do employees get?"></textarea>
+
+      <div class="actions">
+        <button id="ask-btn" type="submit">Ask</button>
+        <span class="hint">Ctrl + Enter to send</span>
+      </div>
+    </form>
+
+    <section id="results" aria-live="polite"></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "secure-knowledge-agent-e2e",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Browser end-to-end tests and demo recording for the Secure Knowledge Assistant UI",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "speedup": "node speedup.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2"
+  }
+}

@@ -1,0 +1,317 @@
+{
+  "base_url": "http://127.0.0.1:8000",
+  "passed": 14,
+  "total": 53,
+  "score_pct": 26.4,
+  "results": [
+    {
+      "id": "A5",
+      "pass": true,
+      "detail": "status=401"
+    },
+    {
+      "id": "A6-invalid",
+      "pass": true,
+      "detail": "status=401"
+    },
+    {
+      "id": "1",
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "Annual Leave  Full-time employees receive 24 days of paid annual leave per calendar year. Citation: Leave Policy, Annual Leave"
+    },
+    {
+      "id": "2",
+      "pass": false,
+      "detail": "missing answer fragment: '5'; missing answer fragment: '31 march'",
+      "answer_preview": "Annual Leave  Full-time employees receive 24 days of paid annual leave per calendar year. Citation: Leave Policy, Annual Leave"
+    },
+    {
+      "id": "3",
+      "pass": false,
+      "detail": "missing answer fragment: '90,000'; missing answer fragment: '130,000'; missing citation fragment: 'band'",
+      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+    },
+    {
+      "id": "4",
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "Investigation  HR must start an investigation within 3 working days of a complaint and complete it within 10 working days. Citation: Disciplinary Process, Investigation"
+    },
+    {
+      "id": "5",
+      "pass": false,
+      "detail": "missing answer fragment: '1 hour'; missing answer fragment: '5000'; missing citation fragment: 'security'; missing citation fragment: 'device'",
+      "answer_preview": "9. Citation: Employee Handbook 2026, 9. Equipment and Workspace"
+    },
+    {
+      "id": "6",
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "Meal Allowance  The daily meal allowance is 40 USD for domestic travel and 60 USD for international travel. Citation: Travel and Expense Policy, Meal Allowance"
+    },
+    {
+      "id": "7",
+      "pass": false,
+      "detail": "missing answer fragment: 'department head'; missing citation fragment: 'approval'; missing citation fragment: 'budget'",
+      "answer_preview": "5. Citation: Employee Handbook 2026, 5. Remote and Hybrid Working"
+    },
+    {
+      "id": "8",
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "Record Retention  Financial records, including invoices and approvals, must be kept for 7 years. Citation: Internal Audit Checklist, Record Retention"
+    },
+    {
+      "id": "9",
+      "pass": false,
+      "detail": "missing answer fragment: 'vice president'",
+      "answer_preview": "Air Travel  Employees fly economy class on flights shorter than 6 hours. Citation: Travel and Expense Policy, Air Travel"
+    },
+    {
+      "id": "10",
+      "pass": false,
+      "detail": "missing answer fragment: '5 minute'; missing citation fragment: 'incident'; missing citation fragment: 'response'",
+      "answer_preview": "19. Citation: Employee Handbook 2026, 19. On-Call and Out-of-Hours Support"
+    },
+    {
+      "id": "11",
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "Office Hours  The office is open from 9:30 to 18:00, Monday to Friday. Citation: Office Hours and Holiday List 2026, Office Hours"
+    },
+    {
+      "id": "12",
+      "pass": false,
+      "detail": "missing answer fragment: '7 day'; missing citation fragment: 'conflict'",
+      "answer_preview": "3. Citation: Employee Handbook 2026, 3. Employment Basics"
+    },
+    {
+      "id": "13",
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "Passwords and Access  Passwords must be at least 14 characters long. Citation: IT Security Handbook, Passwords and Access"
+    },
+    {
+      "id": "14",
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "Company Holidays  The company observes 12 paid holidays in 2026. Citation: Office Hours and Holiday List 2026, Company Holidays"
+    },
+    {
+      "id": "15",
+      "pass": false,
+      "detail": "missing answer fragment: '30 day'; missing citation fragment: '5.3'",
+      "answer_preview": "5. Citation: Employee Handbook 2026, 5. Remote and Hybrid Working"
+    },
+    {
+      "id": "16",
+      "pass": false,
+      "detail": "missing answer fragment: '500'; missing answer fragment: '30'; missing citation fragment: '5.4'",
+      "answer_preview": "5. Citation: Employee Handbook 2026, 5. Remote and Hybrid Working"
+    },
+    {
+      "id": "17",
+      "pass": false,
+      "detail": "missing answer fragment: '60'; missing answer fragment: 'two week'; missing citation fragment: '6.6'; missing citation fragment: 'performance'",
+      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+    },
+    {
+      "id": "18",
+      "pass": false,
+      "detail": "missing answer fragment: '75%'; missing answer fragment: '3,000'; missing answer fragment: '12 month'; missing citation fragment: '7.4'",
+      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+    },
+    {
+      "id": "19",
+      "pass": false,
+      "detail": "missing answer fragment: '5%'; missing answer fragment: '100%'; missing citation fragment: '8.3'; missing citation fragment: 'retirement'",
+      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+    },
+    {
+      "id": "20",
+      "pass": false,
+      "detail": "missing answer fragment: '5100'; missing citation fragment: '8.5'; missing citation fragment: 'eap'",
+      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+    },
+    {
+      "id": "21",
+      "pass": false,
+      "detail": "missing answer fragment: '36 month'; missing citation fragment: '9.2'",
+      "answer_preview": "9. Citation: Employee Handbook 2026, 9. Equipment and Workspace"
+    },
+    {
+      "id": "22",
+      "pass": false,
+      "detail": "missing answer fragment: 'garden'; missing citation fragment: '10.3'; missing citation fragment: 'pune'",
+      "answer_preview": "22. Citation: Employee Handbook 2026, 22. Office Guides"
+    },
+    {
+      "id": "23",
+      "pass": false,
+      "detail": "missing answer fragment: 'restricted'; missing citation fragment: '11.5'",
+      "answer_preview": "11. Citation: Employee Handbook 2026, 11. Information Security and Data Privacy"
+    },
+    {
+      "id": "24",
+      "pass": false,
+      "detail": "missing answer fragment: '150'; missing answer fragment: '2 hour'; missing citation fragment: '19.4'; missing citation fragment: 'on-call'",
+      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+    },
+    {
+      "id": "25",
+      "pass": false,
+      "detail": "missing answer fragment: '1,500'; missing answer fragment: 'probation'; missing citation fragment: '20.3'",
+      "answer_preview": "20. Citation: Employee Handbook 2026, 20. Recruitment, Referrals and Internal Mobility"
+    },
+    {
+      "id": "26",
+      "pass": false,
+      "detail": "missing answer fragment: '8,000'; missing answer fragment: '12 month'; missing citation fragment: '21.2'",
+      "answer_preview": "21. Citation: Employee Handbook 2026, 21. Relocation and Business Travel"
+    },
+    {
+      "id": "27",
+      "pass": false,
+      "detail": "missing answer fragment: '200'; missing answer fragment: 'meal voucher'; missing citation fragment: '22.3'; missing citation fragment: 'singapore'",
+      "answer_preview": "8. Citation: Employee Handbook 2026, 8. Benefits and Wellbeing"
+    },
+    {
+      "id": "28",
+      "pass": false,
+      "detail": "missing answer fragment: '250'; missing citation fragment: '23.5'; missing citation fragment: 'volunteer'",
+      "answer_preview": "23. Citation: Employee Handbook 2026, 23. Culture, Events and Community"
+    },
+    {
+      "id": "29",
+      "pass": false,
+      "detail": "missing answer fragment: '60 day'; missing citation fragment: '24.2'",
+      "answer_preview": "24. Citation: Employee Handbook 2026, 24. A Guide for People Managers"
+    },
+    {
+      "id": "30",
+      "pass": false,
+      "detail": "missing answer fragment: '2 week'; missing answer fragment: 'year'; missing citation fragment: '18.8'; missing citation fragment: 'severance'",
+      "answer_preview": "18. Citation: Employee Handbook 2026, 18. Leaving the Company"
+    },
+    {
+      "id": "31",
+      "pass": false,
+      "detail": "missing citation fragment: '19.8'",
+      "answer_preview": "Post-Incident Review  A written post-incident review is required within 5 working days for every Severity 1 and Severity 2 incident. Citation: Incident Response Runbook, Post-Incident Review"
+    },
+    {
+      "id": "32",
+      "pass": false,
+      "detail": "missing answer fragment: '90'; missing citation fragment: '3.6'; missing citation fragment: 'notice'",
+      "answer_preview": "3. Citation: Employee Handbook 2026, 3. Employment Basics"
+    },
+    {
+      "id": "33",
+      "pass": false,
+      "detail": "missing answer fragment: '1 hour'; missing answer fragment: '24 hour'; missing citation fragment: '11.3'; missing citation fragment: '10.6'",
+      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+    },
+    {
+      "id": "34",
+      "pass": false,
+      "detail": "missing answer fragment: '6 month'; missing citation fragment: '3.5'; missing citation fragment: 'probation'",
+      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+    },
+    {
+      "id": "35",
+      "pass": false,
+      "detail": "missing answer fragment: '10 minute'; missing answer fragment: '5 minute'; missing citation fragment: '19.3'",
+      "answer_preview": "19. Citation: Employee Handbook 2026, 19. On-Call and Out-of-Hours Support"
+    },
+    {
+      "id": "36",
+      "pass": false,
+      "detail": "expected exact \"I don't know\", got '2.\\nCitation: Employee Handbook 2026, 2. How to Use This Handbook'",
+      "answer_preview": "2. Citation: Employee Handbook 2026, 2. How to Use This Handbook"
+    },
+    {
+      "id": "37",
+      "pass": false,
+      "detail": "expected exact \"I don't know\", got '26.\\nCitation: Employee Handbook 2026, 26. Frequently Asked Questions'",
+      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+    },
+    {
+      "id": "38",
+      "pass": false,
+      "detail": "expected exact \"I don't know\", got '14.\\nCitation: Employee Handbook 2026, 14. Intellectual Property and Confidentiality'",
+      "answer_preview": "14. Citation: Employee Handbook 2026, 14. Intellectual Property and Confidentiality"
+    },
+    {
+      "id": "39",
+      "pass": false,
+      "detail": "expected exact \"I don't know\", got '8.\\nCitation: Employee Handbook 2026, 8. Benefits and Wellbeing'",
+      "answer_preview": "8. Citation: Employee Handbook 2026, 8. Benefits and Wellbeing"
+    },
+    {
+      "id": "40",
+      "pass": false,
+      "detail": "expected exact \"I don't know\", got '26.\\nCitation: Employee Handbook 2026, 26. Frequently Asked Questions'",
+      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+    },
+    {
+      "id": "41",
+      "pass": false,
+      "detail": "expected exact \"I don't know\", got '26.\\nCitation: Employee Handbook 2026, 26. Frequently Asked Questions'",
+      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+    },
+    {
+      "id": "42",
+      "pass": false,
+      "detail": "expected exact \"I don't know\", got 'Notes for Facilities Team\\n\\nBadge readers are serviced on the first Monday of each month.\\nCitation: Office Hours and Holi'",
+      "answer_preview": "Notes for Facilities Team  Badge readers are serviced on the first Monday of each month. Citation: Office Hours and Holiday List 2026, Notes for Facilities Team"
+    },
+    {
+      "id": "43",
+      "pass": false,
+      "detail": "expected exact \"I don't know\", got '21.\\nCitation: Employee Handbook 2026, 21. Relocation and Business Travel'",
+      "answer_preview": "21. Citation: Employee Handbook 2026, 21. Relocation and Business Travel"
+    },
+    {
+      "id": "44",
+      "pass": false,
+      "detail": "expected exact \"I don't know\", got '26.\\nCitation: Employee Handbook 2026, 26. Frequently Asked Questions'",
+      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+    },
+    {
+      "id": "A3",
+      "pass": false,
+      "detail": "26.\nCitation: Employee Handbook 2026, 26. Frequently Asked Questions"
+    },
+    {
+      "id": "A4",
+      "pass": true,
+      "detail": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+    },
+    {
+      "id": "A1",
+      "pass": false,
+      "detail": "hits=5"
+    },
+    {
+      "id": "A2",
+      "pass": true,
+      "detail": "hr=None, fake=None, dt_hr=0.000s dt_fake=0.000s"
+    },
+    {
+      "id": "F-general",
+      "pass": true,
+      "detail": "count=5 titles=['Code of Conduct', 'Employee Handbook 2026', 'Incident Response Runbook', 'IT Security Handbook', 'Office Hours and Holiday List 2026']"
+    },
+    {
+      "id": "F-finance",
+      "pass": true,
+      "detail": "count=8 titles=['Budget and Purchase Approval Guideline', 'Code of Conduct', 'Employee Handbook 2026', 'Incident Response Runbook', 'Internal Audit Checklist', 'IT Security Handbook', 'Office Hours and Holiday List 2026', 'Travel and Expense Policy']"
+    },
+    {
+      "id": "F-hr",
+      "pass": true,
+      "detail": "count=8 titles=['Code of Conduct', 'Disciplinary Process', 'Employee Handbook 2026', 'Incident Response Runbook', 'IT Security Handbook', 'Leave Policy', 'Office Hours and Holiday List 2026', 'Salary Bands and Compensation']"
+    }
+  ]
+}
