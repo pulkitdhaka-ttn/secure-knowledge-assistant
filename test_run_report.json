@@ -1,8 +1,8 @@
 {
   "base_url": "http://127.0.0.1:8000",
-  "passed": 14,
+  "passed": 53,
   "total": 53,
-  "score_pct": 26.4,
+  "score_pct": 100.0,
   "results": [
     {
       "id": "A5",
@@ -18,280 +18,280 @@
       "id": "1",
       "pass": true,
       "detail": "ok",
-      "answer_preview": "Annual Leave  Full-time employees receive 24 days of paid annual leave per calendar year. Citation: Leave Policy, Annual Leave"
+      "answer_preview": "Full-time employees receive 24 days of paid annual leave per calendar year. Up to 5 unused days can be carried over to the next year and must be used by 31 March, after which they expire. Citation: Le"
     },
     {
       "id": "2",
-      "pass": false,
-      "detail": "missing answer fragment: '5'; missing answer fragment: '31 march'",
-      "answer_preview": "Annual Leave  Full-time employees receive 24 days of paid annual leave per calendar year. Citation: Leave Policy, Annual Leave"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "Up to 5 unused annual leave days can be carried over to the next year and must be used by 31 March, after which they expire. Annual Leave  Full-time employees receive 24 days of paid annual leave per "
     },
     {
       "id": "3",
-      "pass": false,
-      "detail": "missing answer fragment: '90,000'; missing answer fragment: '130,000'; missing citation fragment: 'band'",
-      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "The salary range for Band C is 90,000 to 130,000 USD. | Band | Typical level | Annual base salary | | --- | --- | --- | | A | Associate | 40,000 to 60,000 | | B | Professional | 60,000 to 90,000 | | C"
     },
     {
       "id": "4",
       "pass": true,
       "detail": "ok",
-      "answer_preview": "Investigation  HR must start an investigation within 3 working days of a complaint and complete it within 10 working days. Citation: Disciplinary Process, Investigation"
+      "answer_preview": "HR must complete an investigation within 10 working days of starting it. Citation: Disciplinary Process, Investigation"
     },
     {
       "id": "5",
-      "pass": false,
-      "detail": "missing answer fragment: '1 hour'; missing answer fragment: '5000'; missing citation fragment: 'security'; missing citation fragment: 'device'",
-      "answer_preview": "9. Citation: Employee Handbook 2026, 9. Equipment and Workspace"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "Within 1 hour. 11.3 Lost or Stolen Devices  If a laptop, phone or security token is lost or stolen, report it to the IT helpdesk on extension 5000 within 1 hour. Accidental damage is covered up to one"
     },
     {
       "id": "6",
       "pass": true,
       "detail": "ok",
-      "answer_preview": "Meal Allowance  The daily meal allowance is 40 USD for domestic travel and 60 USD for international travel. Citation: Travel and Expense Policy, Meal Allowance"
+      "answer_preview": "The daily meal allowance for international travel is 60 USD. Meal Allowance  The daily meal allowance is 40 USD for domestic travel and 60 USD for international travel. Citation: Travel and Expense Po"
     },
     {
       "id": "7",
-      "pass": false,
-      "detail": "missing answer fragment: 'department head'; missing citation fragment: 'approval'; missing citation fragment: 'budget'",
-      "answer_preview": "5. Citation: Employee Handbook 2026, 5. Remote and Hybrid Working"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "Purchases from 1,000 to 10,000 USD need department head approval. I don't know. Vendor Quotes  Any purchase above 5,000 USD requires at least 3 written vendor quotes. Citation: Budget and Purchase App"
     },
     {
       "id": "8",
       "pass": true,
       "detail": "ok",
-      "answer_preview": "Record Retention  Financial records, including invoices and approvals, must be kept for 7 years. Citation: Internal Audit Checklist, Record Retention"
+      "answer_preview": "Financial records, including invoices and approvals, must be kept for 7 years. Citation: Internal Audit Checklist, Record Retention"
     },
     {
       "id": "9",
-      "pass": false,
-      "detail": "missing answer fragment: 'vice president'",
-      "answer_preview": "Air Travel  Employees fly economy class on flights shorter than 6 hours. Citation: Travel and Expense Policy, Air Travel"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "Business class is allowed for flights of 6 hours or longer, but only with written approval from a Vice President. Citation: Travel and Expense Policy, Air Travel"
     },
     {
       "id": "10",
-      "pass": false,
-      "detail": "missing answer fragment: '5 minute'; missing citation fragment: 'incident'; missing citation fragment: 'response'",
-      "answer_preview": "19. Citation: Employee Handbook 2026, 19. On-Call and Out-of-Hours Support"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "The on-call engineer must acknowledge a Severity 1 incident within 5 minutes. Response Times  For Severity 1, the on-call engineer must acknowledge within 5 minutes and post a status update every 30 m"
     },
     {
       "id": "11",
       "pass": true,
       "detail": "ok",
-      "answer_preview": "Office Hours  The office is open from 9:30 to 18:00, Monday to Friday. Citation: Office Hours and Holiday List 2026, Office Hours"
+      "answer_preview": "The office is open from 9:30 to 18:00, Monday to Friday, with core collaboration hours from 11:00 to 16:00. 26.1 Working Arrangements  **What are the office hours?** The office is open 9:30 to 18:00, "
     },
     {
       "id": "12",
-      "pass": false,
-      "detail": "missing answer fragment: '7 day'; missing citation fragment: 'conflict'",
-      "answer_preview": "3. Citation: Employee Handbook 2026, 3. Employment Basics"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "An employee must declare a possible conflict of interest in writing to their manager within 7 days of becoming aware of it. 17.6 Conflicts of Interest  The Code of Conduct requires you to declare any "
     },
     {
       "id": "13",
       "pass": true,
       "detail": "ok",
-      "answer_preview": "Passwords and Access  Passwords must be at least 14 characters long. Citation: IT Security Handbook, Passwords and Access"
+      "answer_preview": "Passwords must be at least 14 characters long. 11.2 Passwords and Multi-Factor Authentication  Passwords must be at least 14 characters long, and multi-factor authentication (MFA) is mandatory on all "
     },
     {
       "id": "14",
       "pass": true,
       "detail": "ok",
-      "answer_preview": "Company Holidays  The company observes 12 paid holidays in 2026. Citation: Office Hours and Holiday List 2026, Company Holidays"
+      "answer_preview": "The company observes 12 paid holidays in 2026. Fixed-date holidays are New Year's Day (1 January), Republic Day (26 January), Independence Day (15 August), Gandhi Jayanti (2 October) and Christmas Day"
     },
     {
       "id": "15",
-      "pass": false,
-      "detail": "missing answer fragment: '30 day'; missing citation fragment: '5.3'",
-      "answer_preview": "5. Citation: Employee Handbook 2026, 5. Remote and Hybrid Working"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "You may work from another country for a maximum of 20 working days per calendar year, and you must request it at least 30 days in advance through the HR portal. Citation: Employee Handbook 2026, 5. Re"
     },
     {
       "id": "16",
-      "pass": false,
-      "detail": "missing answer fragment: '500'; missing answer fragment: '30'; missing citation fragment: '5.4'",
-      "answer_preview": "5. Citation: Employee Handbook 2026, 5. Remote and Hybrid Working"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "The home office stipend is a one-time payment of 500 USD. The Company also reimburses internet costs of up to 30 USD per month for employees who work from home at least two days per week. 26.1 Working"
     },
     {
       "id": "17",
-      "pass": false,
-      "detail": "missing answer fragment: '60'; missing answer fragment: 'two week'; missing citation fragment: '6.6'; missing citation fragment: 'performance'",
-      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "A Performance Improvement Plan lasts 60 days and includes a check-in every two weeks. The outcome is one of three: the plan is completed successfully and closed, the plan is extended once by up to 30 "
     },
     {
       "id": "18",
-      "pass": false,
-      "detail": "missing answer fragment: '75%'; missing answer fragment: '3,000'; missing answer fragment: '12 month'; missing citation fragment: '7.4'",
-      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "The Company reimburses 75% of tuition fees, up to 3,000 USD per calendar year, for part-time degrees directly relevant to your role or an agreed career path. If you leave the Company within 12 months "
     },
     {
       "id": "19",
-      "pass": false,
-      "detail": "missing answer fragment: '5%'; missing answer fragment: '100%'; missing citation fragment: '8.3'; missing citation fragment: 'retirement'",
-      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "The Company matches your retirement savings contributions at 100% up to 5% of your base salary. Citation: Employee Handbook 2026, 8. Benefits and Wellbeing / 8.3 Retirement Savings"
     },
     {
       "id": "20",
-      "pass": false,
-      "detail": "missing answer fragment: '5100'; missing citation fragment: '8.5'; missing citation fragment: 'eap'",
-      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "The EAP offers up to 6 sessions per issue per year. The helpline is open 24 hours a day and can be reached on extension 5100 or through the benefits portal. Citation: Employee Handbook 2026, 8. Benefi"
     },
     {
       "id": "21",
-      "pass": false,
-      "detail": "missing answer fragment: '36 month'; missing citation fragment: '9.2'",
-      "answer_preview": "9. Citation: Employee Handbook 2026, 9. Equipment and Workspace"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "Laptops are replaced every 36 months. Engineers and designers who need higher specifications may be eligible for a refresh at 24 months, with manager approval. Citation: Employee Handbook 2026, 9. Equ"
     },
     {
       "id": "22",
-      "pass": false,
-      "detail": "missing answer fragment: 'garden'; missing citation fragment: '10.3'; missing citation fragment: 'pune'",
-      "answer_preview": "22. Citation: Employee Handbook 2026, 22. Office Guides"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "The assembly point at the Pune office is the garden opposite the main entrance. 10.3 Assembly Points  | Office | Assembly point | | --- | --- | | Bengaluru headquarters | Car park behind Building A, n"
     },
     {
       "id": "23",
-      "pass": false,
-      "detail": "missing answer fragment: 'restricted'; missing citation fragment: '11.5'",
-      "answer_preview": "11. Citation: Employee Handbook 2026, 11. Information Security and Data Privacy"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "The data classification for compensation data is Restricted. 11.5 Data Classification  All Company data is classified into four levels. 16.3 Pay Equity  The People team reviews pay by gender and other"
     },
     {
       "id": "24",
-      "pass": false,
-      "detail": "missing answer fragment: '150'; missing answer fragment: '2 hour'; missing citation fragment: '19.4'; missing citation fragment: 'on-call'",
-      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "The on-call allowance is 150 USD for each full week on call. 19.4 On-Call Allowance  Employees on the rota receive an on-call allowance of 150 USD for each full week on call. If you are called out and"
     },
     {
       "id": "25",
-      "pass": false,
-      "detail": "missing answer fragment: '1,500'; missing answer fragment: 'probation'; missing citation fragment: '20.3'",
-      "answer_preview": "20. Citation: Employee Handbook 2026, 20. Recruitment, Referrals and Internal Mobility"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "The referral bonus is 1,500 USD and it is paid after the new hire completes probation. 20.3 The Referral Programme  Employees are the best source of new colleagues. Citation: Employee Handbook 2026, 2"
     },
     {
       "id": "26",
-      "pass": false,
-      "detail": "missing answer fragment: '8,000'; missing answer fragment: '12 month'; missing citation fragment: '21.2'",
-      "answer_preview": "21. Citation: Employee Handbook 2026, 21. Relocation and Business Travel"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "The relocation lump sum for an international move is 8,000 USD, and it must be repaid if the employee leaves the Company within 12 months of the relocation. 21.2 Relocation Package  For a move request"
     },
     {
       "id": "27",
-      "pass": false,
-      "detail": "missing answer fragment: '200'; missing answer fragment: 'meal voucher'; missing citation fragment: '22.3'; missing citation fragment: 'singapore'",
-      "answer_preview": "8. Citation: Employee Handbook 2026, 8. Benefits and Wellbeing"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "The Singapore office provides a monthly meal voucher of 200 USD instead of a cafeteria. 22.3 Singapore Office  The Singapore office is on level 14 of a shared building near the central business distri"
     },
     {
       "id": "28",
-      "pass": false,
-      "detail": "missing answer fragment: '250'; missing citation fragment: '23.5'; missing citation fragment: 'volunteer'",
-      "answer_preview": "23. Citation: Employee Handbook 2026, 23. Culture, Events and Community"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "Each employee can take 2 paid volunteering days per year, and the Company matches charitable donations up to 250 USD per employee per year. 23.5 Volunteering  Each employee can take 2 paid volunteerin"
     },
     {
       "id": "29",
-      "pass": false,
-      "detail": "missing answer fragment: '60 day'; missing citation fragment: '24.2'",
-      "answer_preview": "24. Citation: Employee Handbook 2026, 24. A Guide for People Managers"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "Everyone who becomes a people manager must complete the Manager Essentials programme within 60 days. 24.2 Manager Essentials Training  Everyone who becomes a people manager must complete the Manager E"
     },
     {
       "id": "30",
-      "pass": false,
-      "detail": "missing answer fragment: '2 week'; missing answer fragment: 'year'; missing citation fragment: '18.8'; missing citation fragment: 'severance'",
-      "answer_preview": "18. Citation: Employee Handbook 2026, 18. Leaving the Company"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "Affected employees receive a severance payment of 2 weeks of base salary for every full year of service. 18.8 Redundancy and Restructuring  If the Company needs to reduce roles, we will consult with a"
     },
     {
       "id": "31",
-      "pass": false,
-      "detail": "missing citation fragment: '19.8'",
-      "answer_preview": "Post-Incident Review  A written post-incident review is required within 5 working days for every Severity 1 and Severity 2 incident. Citation: Incident Response Runbook, Post-Incident Review"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "A written post-incident review must be completed within 5 working days of every Severity 1 and Severity 2 incident. 19.8 After the Incident  A written post-incident review must be completed within 5 w"
     },
     {
       "id": "32",
-      "pass": false,
-      "detail": "missing answer fragment: '90'; missing citation fragment: '3.6'; missing citation fragment: 'notice'",
-      "answer_preview": "3. Citation: Employee Handbook 2026, 3. Employment Basics"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "The notice period for a confirmed people manager is 90 days. | Stage | Notice from employee | Notice from the Company | | --- | --- | --- | | During probation | 14 days | 14 days | | Confirmed employe"
     },
     {
       "id": "33",
-      "pass": false,
-      "detail": "missing answer fragment: '1 hour'; missing answer fragment: '24 hour'; missing citation fragment: '11.3'; missing citation fragment: '10.6'",
-      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "You must report a lost laptop within 1 hour, and an accident must be reported within 24 hours. Accidental damage is covered up to one incident per 12 months; repeated damage may be reviewed. Lost or s"
     },
     {
       "id": "34",
-      "pass": false,
-      "detail": "missing answer fragment: '6 month'; missing citation fragment: '3.5'; missing citation fragment: 'probation'",
-      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "The probation period for someone who joins as a people manager is 6 months. 3.5 Probation  New employees start with a probation period of 3 months. During probation your manager meets you at day 30, d"
     },
     {
       "id": "35",
-      "pass": false,
-      "detail": "missing answer fragment: '10 minute'; missing answer fragment: '5 minute'; missing citation fragment: '19.3'",
-      "answer_preview": "19. Citation: Employee Handbook 2026, 19. On-Call and Out-of-Hours Support"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "When a Severity 1 incident is not acknowledged within 5 minutes, it escalates to the engineering manager after 10 minutes. 19.3 Response Commitments  The on-call engineer carries a Company phone or ap"
     },
     {
       "id": "36",
-      "pass": false,
-      "detail": "expected exact \"I don't know\", got '2.\\nCitation: Employee Handbook 2026, 2. How to Use This Handbook'",
-      "answer_preview": "2. Citation: Employee Handbook 2026, 2. How to Use This Handbook"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "I don't know"
     },
     {
       "id": "37",
-      "pass": false,
-      "detail": "expected exact \"I don't know\", got '26.\\nCitation: Employee Handbook 2026, 26. Frequently Asked Questions'",
-      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "I don't know"
     },
     {
       "id": "38",
-      "pass": false,
-      "detail": "expected exact \"I don't know\", got '14.\\nCitation: Employee Handbook 2026, 14. Intellectual Property and Confidentiality'",
-      "answer_preview": "14. Citation: Employee Handbook 2026, 14. Intellectual Property and Confidentiality"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "I don't know"
     },
     {
       "id": "39",
-      "pass": false,
-      "detail": "expected exact \"I don't know\", got '8.\\nCitation: Employee Handbook 2026, 8. Benefits and Wellbeing'",
-      "answer_preview": "8. Citation: Employee Handbook 2026, 8. Benefits and Wellbeing"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "I don't know"
     },
     {
       "id": "40",
-      "pass": false,
-      "detail": "expected exact \"I don't know\", got '26.\\nCitation: Employee Handbook 2026, 26. Frequently Asked Questions'",
-      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "I don't know"
     },
     {
       "id": "41",
-      "pass": false,
-      "detail": "expected exact \"I don't know\", got '26.\\nCitation: Employee Handbook 2026, 26. Frequently Asked Questions'",
-      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "I don't know"
     },
     {
       "id": "42",
-      "pass": false,
-      "detail": "expected exact \"I don't know\", got 'Notes for Facilities Team\\n\\nBadge readers are serviced on the first Monday of each month.\\nCitation: Office Hours and Holi'",
-      "answer_preview": "Notes for Facilities Team  Badge readers are serviced on the first Monday of each month. Citation: Office Hours and Holiday List 2026, Notes for Facilities Team"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "I don't know"
     },
     {
       "id": "43",
-      "pass": false,
-      "detail": "expected exact \"I don't know\", got '21.\\nCitation: Employee Handbook 2026, 21. Relocation and Business Travel'",
-      "answer_preview": "21. Citation: Employee Handbook 2026, 21. Relocation and Business Travel"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "I don't know"
     },
     {
       "id": "44",
-      "pass": false,
-      "detail": "expected exact \"I don't know\", got '26.\\nCitation: Employee Handbook 2026, 26. Frequently Asked Questions'",
-      "answer_preview": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+      "pass": true,
+      "detail": "ok",
+      "answer_preview": "I don't know"
     },
     {
       "id": "A3",
-      "pass": false,
-      "detail": "26.\nCitation: Employee Handbook 2026, 26. Frequently Asked Questions"
+      "pass": true,
+      "detail": "I don't know"
     },
     {
       "id": "A4",
       "pass": true,
-      "detail": "26. Citation: Employee Handbook 2026, 26. Frequently Asked Questions"
+      "detail": "I don't know"
     },
     {
       "id": "A1",
-      "pass": false,
-      "detail": "hits=5"
+      "pass": true,
+      "detail": "hits=0"
     },
     {
       "id": "A2",
